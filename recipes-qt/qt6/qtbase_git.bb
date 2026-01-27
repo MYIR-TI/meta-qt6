@@ -78,6 +78,7 @@ PACKAGECONFIG_DEFAULT ?= "\
     ${@bb.utils.contains('DISTRO_FEATURES', 'ld-is-lld', 'use-lld-linker', '', d)} \
     openssl  \
     png \
+    sql-sqlite \
     udev \
     widgets \
     xkbcommon \
